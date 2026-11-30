@@ -40,7 +40,8 @@
 
   YJ.catLabel = function (key) { return (data.categories[key] || {}).label || key; };
   YJ.author = function (key) { return data.authors[key] || { name: 'Redaksi', role: 'Tim Yuosant', avatar: '' }; };
-  YJ.articleUrl = function (a) { return 'article.html?id=' + encodeURIComponent(a.slug); };
+  var LOCAL_PREVIEW = location.protocol === 'file:' || /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
+  YJ.articleUrl = function (a) { return encodeURIComponent(a.slug) + (LOCAL_PREVIEW ? '.html' : ''); };
   YJ.img = function (seed, w, h) { return 'assets/img/placeholder.svg'; };
   /* Gambar artikel: pakai ilustrasi lokal bila tersedia, jika tidak pakai placeholder lokal */
   YJ.imgFor = function (a, w, h) { return a.img ? a.img : YJ.img(a.seed, w, h); };

@@ -81,3 +81,17 @@ Seluruh halaman diverifikasi dengan rangkaian smoke test end-to-end
 (Playwright, headless Chromium): **51 pemeriksaan fungsional & visual** —
 navigasi, tema, carousel, filter arsip, validasi form, Mode Baca, fallback
 gambar, dan halaman 404 — semuanya lulus tanpa error konsol.
+
+## SEO: halaman artikel statis & sitemap
+
+Setiap artikel punya URL permanen `/journal/<slug>` (berkas `journal/<slug>.html`
+hasil generate, berisi teks artikel, canonical, Open Graph, dan JSON-LD).
+URL lama `article.html?id=<slug>` dialihkan 301 oleh `functions/journal/article.js`.
+
+Setelah menambah/mengubah artikel di `assets/js/data.js`, jalankan dari root repo:
+
+```bash
+node scripts/build-seo.mjs   # menulis ulang journal/<slug>.html dan /sitemap.xml
+```
+
+Jangan mengedit `journal/<slug>.html` secara manual — perubahan akan tertimpa.

@@ -1,0 +1,17 @@
+# Cloudflare Pages — header tambahan
+# Halaman akun & gerbang member tidak untuk indeks penelusuran.
+/auth/*
+  X-Robots-Tag: noindex, nofollow
+
+/member/*
+  X-Robots-Tag: noindex, nofollow
+
+/journal/article
+  X-Robots-Tag: noindex
+
+# Deployment pratinjau (*.pages.dev) jangan diindeks agar tidak menjadi duplikat yuosant.com.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex

@@ -11,8 +11,9 @@
   var root = qs('#article-root');
   if (!root) return;
 
-  var slug = null;
-  try { slug = new URLSearchParams(location.search).get('id'); } catch (e) {}
+  var slug = window.YJ_SLUG || null;
+  var legacy = false;
+  if (!slug) { try { slug = new URLSearchParams(location.search).get('id'); legacy = !!slug; } catch (e) {} }
 
   var idx = -1;
   data.articles.forEach(function (a, i) { if (a.slug === slug) idx = i; });
@@ -30,6 +31,9 @@
       '</div>';
     return;
   }
+
+  /* URL lama article.html?id=slug → halaman statis /journal/slug (cadangan bila Function tidak aktif) */
+  if (legacy) { location.replace(YJ.articleUrl(a)); return; }
 
   var au = YJ.author(a.author);
 

@@ -1,0 +1,8 @@
+# yuosant.com
+# Halaman akun (/auth/, /member/) sengaja TIDAK diblokir di sini agar Google
+# dapat membaca tag noindex-nya. Endpoint API tidak perlu dirayapi.
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://yuosant.com/sitemap.xml
