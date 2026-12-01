@@ -33,6 +33,68 @@ YJ.data = {
 
   articles: [
     {
+      slug: 'berita-ai-november-2026',
+      title: 'Rangkuman Berita AI November 2026: IPO Anthropic, Drama Nvidia, dan Aturan Chip yang Menyentuh Indonesia',
+      excerpt: 'November 2026 jadi salah satu bulan paling ramai di dunia AI. Kami rangkum lima peristiwa terpentingnya dari sumber resmi, lalu menjelaskan apa artinya bagi pengguna, guru, dan pelaku usaha di Indonesia.',
+      category: 'terkini', author: 'nadia', date: '2026-12-01', readTime: 9,
+      hero: true, editorsPick: true,
+      seed: 'yj-berita-ai-nov26', img: 'assets/img/articles/berita-ai-november-2026.jpg', imgAlt: 'Ilustrasi chip kecerdasan buatan dengan jaringan titik data',
+      tags: ['AI', 'Berita', 'Nvidia', 'Anthropic', 'Gemini', 'ChatGPT', 'Regulasi'],
+      content: [
+        { t: 'p', x: 'Dalam satu bulan, industri AI mencatat IPO terbesar sepanjang sejarah, CEO perusahaan chip paling berharga di dunia mundur lalu kembali, dan Amerika Serikat mewajibkan lisensi ekspor chip AI ke Indonesia. Di saat yang sama, Google dan OpenAI sama-sama merilis model baru. Berikut rangkumannya. Setiap angka kami cek ke dokumen resmi perusahaan, regulator, atau laporan media yang kredibel.' },
+
+        { t: 'h2', x: '1. Anthropic resmi melantai di Nasdaq dengan IPO terbesar sepanjang sejarah' },
+        { t: 'p', x: 'Anthropic, pengembang Claude, menetapkan harga IPO sebesar US$83 per saham pada 18 November. Angka ini di atas rentang awal US$70–78. Sehari kemudian, 19 November, sahamnya mulai diperdagangkan di Nasdaq dengan kode ANT dan dibuka di US$111,50, sekitar 34% di atas harga IPO.' },
+        { t: 'p', x: 'Menurut laporan Benzinga dan TechRepublic, permintaan yang tinggi membuat Anthropic memperbesar penawaran menjadi sekitar 980 juta saham dengan dana terhimpun sekitar US$81,3 miliar. Jumlah itu melampaui rekor SpaceX pada Juni 2026. Kenaikan di pembukaan tidak bertahan penuh: CNBC melaporkan saham ditutup di US$97,17 pada hari pertama, masih sekitar 17% di atas harga IPO.' },
+        { t: 'p', x: 'Konteks pentingnya, Anthropic kini menjadi perusahaan model AI frontier pertama yang sahamnya diperdagangkan publik. Investor akan menjadikannya tolok ukur apakah valuasi AI yang sangat tinggi bisa bertahan. Pesaingnya, OpenAI, menyatakan menunda IPO hingga tahun depan.' },
+
+        { t: 'h2', x: '2. Jensen Huang mundur dari Nvidia, lalu diangkat kembali 11 hari kemudian' },
+        { t: 'p', x: 'Pada 12 November, Nvidia mengumumkan lewat dokumen resmi ke SEC (Form 8-K) bahwa Jensen Huang, pendiri yang memimpin perusahaan selama 33 tahun, mengundurkan diri sebagai CEO dan anggota dewan. CFO Colette Kress ditunjuk sebagai CEO sementara, dan Harvey C. Jones menjadi ketua dewan. Media seperti Axios, NBC News, dan Washington Post melaporkan pengunduran diri itu terjadi setelah muncul pemberitaan tentang hubungan pribadi Huang, termasuk dengan seorang perempuan yang dicurigai badan intelijen AS terkait spionase Tiongkok. Axios mencatat saham Nvidia sempat turun hingga 13% sebelum pulih sebagian.' },
+        { t: 'p', x: 'Ceritanya belum selesai. Pada 23 November, Nvidia kembali melapor ke SEC bahwa dewan direksi secara bulat mengangkat lagi Huang sebagai Presiden, CEO, dan anggota dewan, efektif saat itu juga. Kress kembali fokus sebagai CFO. Bagi pasar, drama ini menunjukkan betapa besar ketergantungan industri AI global pada satu perusahaan, dan pada satu figur di dalamnya.' },
+
+        { t: 'h2', x: '3. Aturan ekspor chip AI baru dari AS: Indonesia kini wajib lisensi' },
+        { t: 'p', x: 'Bagi Indonesia, inilah berita paling penting bulan ini. Biro Industri dan Keamanan (BIS) Departemen Perdagangan AS mengumumkan aturan sementara berjudul “Addressing Remote Access to Advanced Semiconductors” pada 16 November. Aturan itu terbit di Federal Register dan berlaku sejak 19 November 2026 tanpa masa transisi.' },
+        { t: 'list', items: [
+          'Ekspor chip AI canggih (termasuk GPU kelas data center) ke Indonesia, Malaysia, Singapura, Thailand, dan Brasil kini wajib lisensi dari pemerintah AS. BIS menilai kelima negara ini berisiko tinggi menjadi jalur pengalihan chip.',
+          'Ada pengecualian bagi penerima yang berkantor pusat (atau induk usahanya) di AS, dengan syarat eksportir menyerahkan laporan bulanan.',
+          'Pusat data di mana pun yang menyewakan komputasi dalam jumlah besar kepada perusahaan berbasis di Tiongkok juga butuh lisensi.',
+          'Aturan ini sekaligus mencabut AI Diffusion Rule era Januari 2025 secara resmi. Masukan publik dibuka hingga 19 Januari 2027.'
+        ]},
+        { t: 'p', x: 'Katadata dan Bisnis.com melaporkan pemerintah Indonesia sedang mengkaji dampaknya, terutama terhadap investasi pusat data yang masih sangat bergantung pada chip impor buatan perusahaan AS. Perlu dicatat, aturan ini bukan larangan total. Chip tetap bisa masuk, tetapi lewat proses lisensi yang ditinjau kasus per kasus. Dampak praktisnya kemungkinan berupa proses pengadaan yang lebih lama dan lebih mahal bagi penyedia cloud dan pusat data lokal.' },
+        { t: 'quote', x: 'Bagi pengguna biasa, layanan AI di ponsel tidak akan berubah besok pagi. Yang berubah adalah biaya dan kecepatan membangun infrastruktur AI di dalam negeri.', cite: 'Redaksi Yuosant Journal' },
+
+        { t: 'h2', x: '4. Google: Gemini 4 Hydrogen kini gratis untuk semua orang' },
+        { t: 'p', x: 'Pada 12 November, Google merilis Gemini 4 Hydrogen, model yang dirancang untuk cepat dan efisien. Berbeda dari model Gemini 4 sebelumnya (Carbon dan Argon) yang hanya untuk pelanggan berbayar, Hydrogen langsung menjadi model bawaan AI Mode di Google Search untuk semua pengguna di seluruh dunia. Google juga memakainya untuk menjawab pertanyaan tersulit di AI Overviews. Lewat blog resmi berbahasa Indonesia, Google menyebut Hydrogen juga tersedia di aplikasi Gemini, Google AI Studio, Gemini API, dan Gemini for business.' },
+        { t: 'p', x: 'Menurut klaim Google, Hydrogen 2,5 kali lebih cepat daripada Gemini 3.8 Flash pada pengaturan bawaan, dan lebih dari lima kali lebih jarang membuat klaim keliru. Harga API-nya mulai US$1,50 per satu juta token input dan US$7,50 per satu juta token output.' },
+
+        { t: 'h2', x: '5. OpenAI: GPT-6.2 Astra dan Sol, plus versi baru di ChatGPT' },
+        { t: 'p', x: 'Pada 17 November, OpenAI meluncurkan dua model baru. GPT-6.2 Astra ditujukan untuk pekerjaan profesional dan ilmiah yang berat, sedangkan GPT-6.2 Sol lebih hemat untuk tugas sehari-hari. Keduanya tersedia di ChatGPT Work dan Codex. Harga API Astra US$8 (input) dan US$40 (output) per satu juta token, sedangkan Sol US$2 dan US$10. OpenAI juga menyebut Astra sebagai model terkuatnya di bidang keamanan siber.' },
+        { t: 'p', x: 'Lalu pada 23 November, menurut catatan rilis resmi ChatGPT, OpenAI menghadirkan versi GPT-6.2 yang dioptimalkan untuk tab chat bagi pelanggan Plus, Pro, Business, dan Enterprise. Dalam pengujian internal OpenAI, skor pemahaman gambarnya naik dari 47,4% menjadi 71,7% dibanding GPT-6. Pengguna gratis dan paket Go belum mendapat jadwal.' },
+
+        { t: 'h2', x: 'Potret Indonesia: banyak pengguna, tapi pemakaian masih dangkal' },
+        { t: 'p', x: 'Laporan e-Conomy SEA 2026 dari Google, Temasek, dan Bain & Company memberi konteks yang menarik. Indonesia memiliki sekitar 162 juta pengguna AI aktif bulanan, termasuk sekitar 105 juta pengguna AI generatif di usia kerja, atau 54% populasi pekerja. Ini basis pengguna terbesar di Asia Tenggara.' },
+        { t: 'p', x: 'Namun intensitasnya justru paling rendah. Pemakaian per kapita (diukur dari jumlah token) adalah yang terkecil di antara enam negara ASEAN yang disurvei. Sekitar 80–85% pemakaian AI di Indonesia masih untuk keperluan pribadi, bukan bisnis. Laporan yang sama mencatat mayoritas pengguna belajar sendiri, tanpa pelatihan formal.' },
+
+        { t: 'h2', x: 'Apa artinya untuk Anda' },
+        { t: 'list', items: [
+          'Pengguna umum: AI makin murah dan makin pintar. Gemini 4 Hydrogen bisa langsung dicoba di AI Mode Google Search tanpa berlangganan. Tetap cek ulang fakta penting, karena klaim “lebih jarang keliru” bukan berarti tidak pernah keliru.',
+          'Guru dan sekolah: celah terbesar Indonesia ada pada cara memakai AI, bukan akses. Mengajarkan cara bertanya, memverifikasi, dan mengutip sumber kini sama pentingnya dengan mengajarkan cara mengetik.',
+          'UMKM: 80% lebih pemakaian AI masih untuk urusan pribadi. Usaha yang mulai memakai AI untuk deskripsi produk, membalas pelanggan, atau merapikan pembukuan masih punya ruang unggul yang lebar.',
+          'Pengembang dan penyedia layanan: harga API makin kompetitif, tetapi aturan chip AS bisa membuat kapasitas GPU lokal lebih mahal dan lambat bertambah. Rancang aplikasi agar bisa berpindah penyedia model.'
+        ]},
+        { t: 'h2', x: 'Sumber utama' },
+        { t: 'list', items: [
+          'NVIDIA, Form 8-K ke SEC: pengumuman transisi CEO (12 November 2026) dan pengangkatan kembali Jensen Huang (23 November 2026).',
+          'Bureau of Industry and Security (BIS), interim final rule “Addressing Remote Access to Advanced Semiconductors”, Federal Register 19 November 2026; ringkasan hukum dari Mayer Brown, Greenberg Traurig, dan Simpson Thacher.',
+          'Google, “Memperkenalkan Gemini 4 Hydrogen” (blog.google, 12 November 2026).',
+          'OpenAI, pengumuman GPT-6.2 Astra & Sol (17 November 2026) dan ChatGPT Release Notes (23 November 2026).',
+          'Google, Temasek & Bain & Company, laporan e-Conomy SEA 2026 dan lembar data Indonesia.',
+          'Liputan IPO Anthropic dari Fox Business, TechRepublic, NPR, Benzinga, dan Al Jazeera (19 November 2026); liputan dampak di Indonesia dari Katadata dan Bisnis.com.'
+        ]},
+        { t: 'p', x: 'Catatan redaksi: harga saham, harga API, dan status aturan dapat berubah. Artikel ini mencerminkan informasi per 1 Desember 2026.' }
+      ]
+    },
+    {
       slug: 'prompt-ai-pekerja-kantoran',
       title: '7 Prompt AI yang Benar-Benar Berguna untuk Pekerja Kantoran',
       excerpt: 'Lupakan daftar “100 prompt terbaik” yang viral. Ini tujuh pola prompt yang kami pakai setiap hari untuk merangkum rapat, menyusun email sulit, dan membaca dokumen panjang.',
