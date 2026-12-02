@@ -175,7 +175,7 @@ a.bento-cta:hover { text-decoration: underline; }
   .spotlight-visual { align-self: stretch; aspect-ratio: auto; }
   .spotlight-copy { padding: 24px clamp(18px, 3.4vw, 50px); }
   .showcase-bento { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .bento-card:first-child { grid-column: 1 / -1; }
+  .bento-card:first-child, .bento-card:last-child { grid-column: 1 / -1; }
 }
 @media (min-width: 980px) {
   .showcase-feature { min-height: clamp(365px, 35vw, 520px); }
@@ -193,6 +193,7 @@ a.bento-cta:hover { text-decoration: underline; }
   .bento-card:first-child h4 { font-size: 32px; }
   .bento-card:nth-child(n+4) { grid-template-columns: minmax(0, 1fr); }
   .bento-card:nth-child(n+4) > .bento-art { height: 72px; object-fit: contain; aspect-ratio: auto; }
+  .bento-card:last-child { grid-column: span 6; }
 }
 @media (prefers-reduced-motion: reduce) {
   .spotlight-copy, .spotlight-visual .bento-art { animation: none; }

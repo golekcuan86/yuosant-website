@@ -564,6 +564,8 @@ p{letter-spacing:-.012em}
 .footer-directory a { color: #2e574f; font-size: .875rem; padding-block: 4px; }
 .footer-directory a:hover { color: #006b54; text-decoration: underline; }
 .footer-identity p { color: #2e574f; font-size: .875rem; }
+.footer-partner { display: grid; justify-items: start; gap: 8px; margin: 18px 0 0; font-size: .75rem; }
+.footer-partner img { width: 160px; height: auto; border-radius: 9px; box-shadow: 0 6px 16px #04030b2e; }
 .footer-copyright { display: block; border-top: 1px solid #c5d8d0; margin-top: 32px; padding-top: 20px; color: #2e574f; }
 
 @media (max-width: 960px) {
